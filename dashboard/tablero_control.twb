@@ -1,0 +1,3386 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook _.fcp.WorkbookFingerprinting.true...author-id="5e6f15ba4e188259723f3fa3dfe7f9e6346986749fbc79ff50704a87cdd1a719" _.fcp.WorkbookFingerprinting.true...creator-author-id="5e6f15ba4e188259723f3fa3dfe7f9e6346986749fbc79ff50704a87cdd1a719" _.fcp.WorkbookFingerprinting.true...creator-license-type="public" _.fcp.WorkbookFingerprinting.true...creator-machine-id="5e6f15ba4e188259723f3fa3dfe7f9e6346986749fbc79ff50704a87cdd1a719" _.fcp.WorkbookFingerprinting.true...license-type="public" _.fcp.WorkbookFingerprinting.true...machine-id="5e6f15ba4e188259723f3fa3dfe7f9e6346986749fbc79ff50704a87cdd1a719" original-version="18.1" source-build="2026.3.2 (20263.26.1120.1648)" source-platform="mac" version="18.1">
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <datasources>
+    <datasource hasconnection="false" inline="true" name="Parameters" version="18.1">
+      <aliases enabled="yes" />
+      <column caption="Capacidad de contacto" datatype="integer" default-format="#,##0" name="[Capacidad de contacto]" param-domain-type="range" role="measure" type="quantitative" value="500">
+        <calculation class="tableau" formula="500" />
+        <range granularity="100" max="1000" min="100" />
+      </column>
+    </datasource>
+    <datasource caption="Telco Customer Churn" inline="true" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Telco Customer Churn" name="hyper.5c62497acbcb4f6d92d354e3791a">
+            <connection authentication="auth-none" author-locale="en_US" class="hyper" dbname="./data/telco_tableau.hyper" default-settings="yes" port="" sslmode="" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.5c62497acbcb4f6d92d354e3791a" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="integer" name="context">0</attribute>
+              <attribute datatype="string" name="header">&amp;quot;true&amp;quot;</attribute>
+              <attribute datatype="integer" name="outcome">2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CustomerID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[CustomerID]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>CustomerID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Zip Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zip Code]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Zip Code</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Lat Long</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Lat Long]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Lat Long</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Latitude]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Latitude</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Longitude]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Longitude</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Senior Citizen</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Senior Citizen]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Senior Citizen</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Partner</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Partner]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Partner</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Dependents</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Dependents]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Dependents</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Tenure Months</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Tenure Months]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Tenure Months</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Phone Service</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Phone Service]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Phone Service</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Multiple Lines</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Multiple Lines]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Multiple Lines</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Internet Service</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Internet Service]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Internet Service</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Online Security</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Online Security]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Online Security</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Online Backup</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Online Backup]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Online Backup</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Device Protection</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Device Protection]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Device Protection</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Tech Support</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Tech Support]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Tech Support</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Streaming TV</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Streaming TV]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Streaming TV</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Streaming Movies</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Streaming Movies]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Streaming Movies</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Contract</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Contract]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Contract</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Paperless Billing</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Paperless Billing]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Paperless Billing</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Payment Method</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Payment Method]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Payment Method</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Monthly Charges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Monthly Charges]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Monthly Charges</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Total Charges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Total Charges]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Total Charges</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Churn Label</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Churn Label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Churn Label</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Churn Value</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Churn Value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Churn Value</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Churn Score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Churn Score]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Churn Score</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CLTV</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CLTV]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>CLTV</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Churn Reason</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Churn Reason]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Churn Reason</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>tenure_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[tenure_group]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>tenure_group</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>risk_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[risk_segment]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>risk_segment</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>value_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[value_segment]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>value_segment</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>value_risk_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[value_risk_segment]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>value_risk_segment</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>churn_probability_oof</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[churn_probability_oof]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>churn_probability_oof</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>churn_prediction_umbral_050</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[churn_prediction_umbral_050]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>churn_prediction_umbral_050</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>churn_prediction_umbral_cv_f1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[churn_prediction_umbral_cv_f1]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>churn_prediction_umbral_cv_f1</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;I8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>threshold_cv_f1</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[threshold_cv_f1]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>threshold_cv_f1</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>score_method</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[score_method]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>score_method</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>ranking_prioridad</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ranking_prioridad]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>ranking_prioridad</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>accion_asignada</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[accion_asignada]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>accion_asignada</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>seleccion_hibrida</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[seleccion_hibrida]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>seleccion_hibrida</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>seleccion_mayor_riesgo</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[seleccion_mayor_riesgo]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>seleccion_mayor_riesgo</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>seleccion_riesgo_cltv</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[seleccion_riesgo_cltv]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>seleccion_riesgo_cltv</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>capacidad_escenario</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[capacidad_escenario]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>capacidad_escenario</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>segmento_valor_riesgo_oof</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[segmento_valor_riesgo_oof]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>segmento_valor_riesgo_oof</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>prioridad_cuadrante</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[prioridad_cuadrante]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prioridad_cuadrante</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>estrategia_segmento</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[estrategia_segmento]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>estrategia_segmento</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>accion_candidata</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[accion_candidata]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>accion_candidata</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>motivo_recomendacion</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[motivo_recomendacion]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>motivo_recomendacion</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RUS_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;WSTR&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>oportunidad_crecimiento</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[oportunidad_crecimiento]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>oportunidad_crecimiento</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>valor_alto_oof</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[valor_alto_oof]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>valor_alto_oof</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>riesgo_alto_oof</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[riesgo_alto_oof]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>riesgo_alto_oof</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;BOOL&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>umbral_valor_cltv</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[umbral_valor_cltv]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>umbral_valor_cltv</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>umbral_riesgo_oof</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[umbral_riesgo_oof]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>umbral_riesgo_oof</remote-alias>
+            <ordinal>57</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>riesgo_por_cltv</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[riesgo_por_cltv]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>riesgo_por_cltv</remote-alias>
+            <ordinal>58</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">&amp;quot;R8&amp;quot;</attribute>
+            </attributes>
+            <object-id>[telco!tableau_D95F671D367FD20D6AC62081236EE72C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[CustomerID]" caption="CustomerID" datatype="string" role="dimension" type="nominal" />
+      <column name="[Count]" caption="Count" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[Country]" caption="Country" datatype="string" role="dimension" type="nominal" />
+      <column name="[State]" caption="State" datatype="string" role="dimension" type="nominal" />
+      <column name="[City]" caption="City" datatype="string" role="dimension" type="nominal" />
+      <column name="[Zip Code]" caption="Zip Code" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[Lat Long]" caption="Lat Long" datatype="string" role="dimension" type="nominal" />
+      <column name="[Latitude]" caption="Latitude" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[Longitude]" caption="Longitude" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[Gender]" caption="Gender" datatype="string" role="dimension" type="nominal" />
+      <column name="[Senior Citizen]" caption="Senior Citizen" datatype="string" role="dimension" type="nominal" />
+      <column name="[Partner]" caption="Partner" datatype="string" role="dimension" type="nominal" />
+      <column name="[Dependents]" caption="Dependents" datatype="string" role="dimension" type="nominal" />
+      <column name="[Tenure Months]" caption="Tenure Months" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[Phone Service]" caption="Phone Service" datatype="string" role="dimension" type="nominal" />
+      <column name="[Multiple Lines]" caption="Multiple Lines" datatype="string" role="dimension" type="nominal" />
+      <column name="[Internet Service]" caption="Internet Service" datatype="string" role="dimension" type="nominal" />
+      <column name="[Online Security]" caption="Online Security" datatype="string" role="dimension" type="nominal" />
+      <column name="[Online Backup]" caption="Online Backup" datatype="string" role="dimension" type="nominal" />
+      <column name="[Device Protection]" caption="Device Protection" datatype="string" role="dimension" type="nominal" />
+      <column name="[Tech Support]" caption="Tech Support" datatype="string" role="dimension" type="nominal" />
+      <column name="[Streaming TV]" caption="Streaming TV" datatype="string" role="dimension" type="nominal" />
+      <column name="[Streaming Movies]" caption="Streaming Movies" datatype="string" role="dimension" type="nominal" />
+      <column name="[Contract]" caption="Contract" datatype="string" role="dimension" type="nominal" />
+      <column name="[Paperless Billing]" caption="Paperless Billing" datatype="string" role="dimension" type="nominal" />
+      <column name="[Payment Method]" caption="Payment Method" datatype="string" role="dimension" type="nominal" />
+      <column name="[Monthly Charges]" caption="Monthly Charges" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[Total Charges]" caption="Total Charges" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[Churn Label]" caption="Churn Label" datatype="string" role="dimension" type="nominal" />
+      <column name="[Churn Value]" caption="Churn Value" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="p0.0%" />
+      <column name="[Churn Score]" caption="Churn Score" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[CLTV]" caption="CLTV" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[Churn Reason]" caption="Churn Reason" datatype="string" role="dimension" type="nominal" />
+      <column name="[tenure_group]" caption="tenure_group" datatype="string" role="dimension" type="nominal" />
+      <column name="[risk_segment]" caption="risk_segment" datatype="string" role="dimension" type="nominal" />
+      <column name="[value_segment]" caption="value_segment" datatype="string" role="dimension" type="nominal" />
+      <column name="[value_risk_segment]" caption="value_risk_segment" datatype="string" role="dimension" type="nominal" />
+      <column name="[churn_probability_oof]" caption="churn_probability_oof" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="p0.0%" />
+      <column name="[churn_prediction_umbral_050]" caption="churn_prediction_umbral_050" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[churn_prediction_umbral_cv_f1]" caption="churn_prediction_umbral_cv_f1" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+      <column name="[threshold_cv_f1]" caption="threshold_cv_f1" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[score_method]" caption="score_method" datatype="string" role="dimension" type="nominal" />
+      <column name="[ranking_prioridad]" caption="ranking_prioridad" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[accion_asignada]" caption="accion_asignada" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[seleccion_hibrida]" caption="seleccion_hibrida" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[seleccion_mayor_riesgo]" caption="seleccion_mayor_riesgo" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[seleccion_riesgo_cltv]" caption="seleccion_riesgo_cltv" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[capacidad_escenario]" caption="capacidad_escenario" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[segmento_valor_riesgo_oof]" caption="segmento_valor_riesgo_oof" datatype="string" role="dimension" type="nominal" />
+      <column name="[prioridad_cuadrante]" caption="prioridad_cuadrante" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[estrategia_segmento]" caption="estrategia_segmento" datatype="string" role="dimension" type="nominal" />
+      <column name="[accion_candidata]" caption="accion_candidata" datatype="string" role="dimension" type="nominal" />
+      <column name="[motivo_recomendacion]" caption="motivo_recomendacion" datatype="string" role="dimension" type="nominal" />
+      <column name="[oportunidad_crecimiento]" caption="oportunidad_crecimiento" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[valor_alto_oof]" caption="valor_alto_oof" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[riesgo_alto_oof]" caption="riesgo_alto_oof" datatype="boolean" role="dimension" type="nominal" />
+      <column name="[umbral_valor_cltv]" caption="umbral_valor_cltv" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[umbral_riesgo_oof]" caption="umbral_riesgo_oof" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[riesgo_por_cltv]" caption="riesgo_por_cltv" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+      <column name="[Clientes]" caption="Clientes" datatype="integer" role="measure" type="quantitative" default-format="#,##0">
+        <calculation class="tableau" formula="1" />
+      </column>
+      <column name="[Bajas observadas]" caption="Bajas observadas" datatype="integer" role="measure" type="quantitative" default-format="#,##0">
+        <calculation class="tableau" formula="[Churn Value]" />
+      </column>
+      <column name="[CLTV asociado a bajas]" caption="CLTV asociado a bajas" datatype="real" role="measure" type="quantitative" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [Churn Value] = 1 THEN [CLTV] END" />
+      </column>
+      <column name="[Cargos mensuales de bajas]" caption="Cargos mensuales de bajas" datatype="real" role="measure" type="quantitative" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [Churn Value] = 1 THEN [Monthly Charges] END" />
+      </column>
+      <column name="[Exposición de seleccionados]" caption="Exposición de seleccionados" datatype="real" role="measure" type="quantitative" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [accion_asignada] THEN [churn_probability_oof] * [CLTV] END" />
+      </column>
+      <column name="[Contactos asignados]" caption="Contactos asignados" datatype="integer" role="measure" type="quantitative" default-format="#,##0">
+        <calculation class="tableau" formula="IF [accion_asignada] THEN 1 ELSE 0 END" />
+      </column>
+      <column name="[Valor esperado retenido (15% supuesto)]" caption="Valor esperado retenido (15% supuesto)" datatype="real" role="measure" type="quantitative" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [accion_asignada] THEN [churn_probability_oof] * [CLTV] * 0.15 END" />
+      </column>
+      <column name="[Clientes alto riesgo OOF]" caption="Clientes alto riesgo OOF" datatype="integer" role="measure" type="quantitative" default-format="#,##0">
+        <calculation class="tableau" formula="IF [riesgo_alto_oof] THEN 1 ELSE 0 END" />
+      </column>
+      <column name="[Contactos del escenario]" caption="Contactos del escenario" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0">
+        <calculation class="tableau" formula="IF [Churn Value] = 0 AND [ranking_prioridad] &lt;= [Parameters].[Capacidad de contacto] THEN 1 ELSE 0 END" />
+      </column>
+      <column name="[Exposición del escenario]" caption="Exposición del escenario" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [Contactos del escenario] = 1 THEN [churn_probability_oof] * [CLTV] END" />
+      </column>
+      <column name="[Valor esperado retenido escenario 15%]" caption="Valor esperado retenido escenario 15%" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00">
+        <calculation class="tableau" formula="IF [Contactos del escenario] = 1 THEN [churn_probability_oof] * [CLTV] * 0.15 END" />
+      </column>
+      <column name="[Estado de atención]" caption="Estado de atención" datatype="string" role="dimension" type="nominal">
+        <calculation class="tableau" formula="IF [Churn Value] = 1 THEN &quot;Baja observada&quot; ELSEIF [Contactos del escenario] = 1 THEN &quot;Dentro de capacidad&quot; ELSE &quot;Elegible fuera de capacidad&quot; END" />
+      </column>
+      <column name="[Detalle de cliente]" caption="Detalle de cliente" datatype="string" role="dimension" type="nominal">
+        <calculation class="tableau" formula="&quot;Contrato: &quot; + IFNULL([Contract], &quot;n/d&quot;) + &quot; | Antigüedad: &quot; + IFNULL(STR([Tenure Months]), &quot;n/d&quot;) + &quot; meses | CLTV (índice): &quot; + IFNULL(STR([CLTV]), &quot;n/d&quot;) + &quot; | Riesgo OOF: &quot; + IFNULL(STR(ROUND([churn_probability_oof], 3)), &quot;n/d&quot;) + &quot; | Segmento: &quot; + IFNULL([segmento_valor_riesgo_oof], &quot;n/d&quot;) + &quot; | Acción: &quot; + IFNULL([accion_candidata], &quot;Sin acción asignada&quot;)" />
+      </column>
+      <drill-paths>
+        <drill-path name="Perfil contractual y servicios">
+          <field>[Contract]</field>
+          <field>[Internet Service]</field>
+          <field>[Online Security]</field>
+          <field>[Tech Support]</field>
+        </drill-path>
+        <drill-path name="Antigüedad y contrato">
+          <field>[tenure_group]</field>
+          <field>[Contract]</field>
+        </drill-path>
+        <drill-path name="Ubicación de cliente">
+          <field>[State]</field>
+          <field>[City]</field>
+          <field>[CustomerID]</field>
+        </drill-path>
+        <drill-path name="Segmento valor-riesgo">
+          <field>[value_risk_segment]</field>
+          <field>[value_segment]</field>
+          <field>[risk_segment]</field>
+        </drill-path>
+      </drill-paths>
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <object-graph>
+        <objects>
+          <object caption="telco_tableau" id="telco!tableau_D95F671D367FD20D6AC62081236EE72C">
+            <properties context="">
+              <relation connection="excel-direct.d7cc01e887de53790faea8fee606" name="telco_tableau" table="[telco_tableau$]" type="table">
+                <columns header="yes" outcome="2">
+                  <column datatype="string" name="CustomerID" ordinal="0" />
+                  <column datatype="integer" name="Count" ordinal="1" />
+                  <column datatype="string" name="Country" ordinal="2" />
+                  <column datatype="string" name="State" ordinal="3" />
+                  <column datatype="string" name="City" ordinal="4" />
+                  <column datatype="integer" name="Zip Code" ordinal="5" />
+                  <column datatype="string" name="Lat Long" ordinal="6" />
+                  <column datatype="real" name="Latitude" ordinal="7" />
+                  <column datatype="real" name="Longitude" ordinal="8" />
+                  <column datatype="string" name="Gender" ordinal="9" />
+                  <column datatype="string" name="Senior Citizen" ordinal="10" />
+                  <column datatype="string" name="Partner" ordinal="11" />
+                  <column datatype="string" name="Dependents" ordinal="12" />
+                  <column datatype="integer" name="Tenure Months" ordinal="13" />
+                  <column datatype="string" name="Phone Service" ordinal="14" />
+                  <column datatype="string" name="Multiple Lines" ordinal="15" />
+                  <column datatype="string" name="Internet Service" ordinal="16" />
+                  <column datatype="string" name="Online Security" ordinal="17" />
+                  <column datatype="string" name="Online Backup" ordinal="18" />
+                  <column datatype="string" name="Device Protection" ordinal="19" />
+                  <column datatype="string" name="Tech Support" ordinal="20" />
+                  <column datatype="string" name="Streaming TV" ordinal="21" />
+                  <column datatype="string" name="Streaming Movies" ordinal="22" />
+                  <column datatype="string" name="Contract" ordinal="23" />
+                  <column datatype="string" name="Paperless Billing" ordinal="24" />
+                  <column datatype="string" name="Payment Method" ordinal="25" />
+                  <column datatype="real" name="Monthly Charges" ordinal="26" />
+                  <column datatype="real" name="Total Charges" ordinal="27" />
+                  <column datatype="string" name="Churn Label" ordinal="28" />
+                  <column datatype="integer" name="Churn Value" ordinal="29" />
+                  <column datatype="integer" name="Churn Score" ordinal="30" />
+                  <column datatype="integer" name="CLTV" ordinal="31" />
+                  <column datatype="string" name="Churn Reason" ordinal="32" />
+                  <column datatype="string" name="tenure_group" ordinal="33" />
+                  <column datatype="string" name="risk_segment" ordinal="34" />
+                  <column datatype="string" name="value_segment" ordinal="35" />
+                  <column datatype="string" name="value_risk_segment" ordinal="36" />
+                  <column datatype="real" name="churn_probability_oof" ordinal="37" />
+                  <column datatype="integer" name="churn_prediction_umbral_050" ordinal="38" />
+                  <column datatype="integer" name="churn_prediction_umbral_cv_f1" ordinal="39" />
+                  <column datatype="real" name="threshold_cv_f1" ordinal="40" />
+                  <column datatype="string" name="score_method" ordinal="41" />
+                  <column datatype="real" name="ranking_prioridad" ordinal="42" />
+                  <column datatype="boolean" name="accion_asignada" ordinal="43" />
+                  <column datatype="boolean" name="seleccion_hibrida" ordinal="44" />
+                  <column datatype="boolean" name="seleccion_mayor_riesgo" ordinal="45" />
+                  <column datatype="boolean" name="seleccion_riesgo_cltv" ordinal="46" />
+                  <column datatype="real" name="capacidad_escenario" ordinal="47" />
+                  <column datatype="string" name="segmento_valor_riesgo_oof" ordinal="48" />
+                  <column datatype="real" name="prioridad_cuadrante" ordinal="49" />
+                  <column datatype="string" name="estrategia_segmento" ordinal="50" />
+                  <column datatype="string" name="accion_candidata" ordinal="51" />
+                  <column datatype="string" name="motivo_recomendacion" ordinal="52" />
+                  <column datatype="boolean" name="oportunidad_crecimiento" ordinal="53" />
+                  <column datatype="boolean" name="valor_alto_oof" ordinal="54" />
+                  <column datatype="boolean" name="riesgo_alto_oof" ordinal="55" />
+                  <column datatype="real" name="umbral_valor_cltv" ordinal="56" />
+                  <column datatype="real" name="umbral_riesgo_oof" ordinal="57" />
+                  <column datatype="real" name="riesgo_por_cltv" ordinal="58" />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="Evaluación de modelos" inline="true" name="federated.2a73f8aa314f44c4a5cd8e8b2a31" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Evaluación de modelos" name="hyper.3ab5f8c03e4b4a8098afe91b4f71">
+            <connection authentication="auth-none" author-locale="en_US" class="hyper" dbname="./data/telco_tableau.hyper" default-settings="yes" port="" sslmode="" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.3ab5f8c03e4b4a8098afe91b4f71" name="ModelMetrics" table="[Extract].[ModelMetrics]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>modelo</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[modelo]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>modelo</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>conjunto</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[conjunto]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>conjunto</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>umbral</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[umbral]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>umbral</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>roc_auc</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[roc_auc]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>roc_auc</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>average_precision</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[average_precision]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>average_precision</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>precision</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[precision]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>precision</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>recall</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[recall]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>recall</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>f1</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[f1]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>f1</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>brier</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[brier]</local-name>
+            <parent-name>[ModelMetrics]</parent-name>
+            <remote-alias>brier</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Average</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[modelo]" caption="modelo" datatype="string" role="dimension" type="nominal" />
+      <column name="[conjunto]" caption="conjunto" datatype="string" role="dimension" type="nominal" />
+      <column name="[umbral]" caption="umbral" datatype="real" role="measure" type="quantitative" aggregation="Average" />
+      <column name="[roc_auc]" caption="roc_auc" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+      <column name="[average_precision]" caption="average_precision" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+      <column name="[precision]" caption="precision" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+      <column name="[recall]" caption="recall" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+      <column name="[f1]" caption="f1" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+      <column name="[brier]" caption="brier" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="0.000" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption="Filtrar clientes del segmento" name="[Action04ClientDrill]">
+      <activation auto-clear="true" type="on-select" />
+      <source dashboard="04 Plan prescriptivo" type="sheet">
+        <exclude-sheet name="04 Detalle de cliente" />
+      </source>
+      <command command="tsc:tsl-filter">
+        <param name="exclude" value="04 Contactos seleccionados,04 Valor esperado por segmento,04 Exposición por segmento" />
+        <param name="on-empty" value="all" />
+        <param name="target" value="04 Plan prescriptivo" />
+      </command>
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+      </datasources>
+      <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+        <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+        <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+      </datasource-dependencies>
+    </action>
+    <action caption="Abrir clientes del segmento en el plan" name="[Action02To04Drill]">
+      <activation auto-clear="true" type="on-select" />
+      <source dashboard="02 Diagnóstico" type="sheet">
+        <exclude-sheet name="02 Motivos de churn" />
+        <exclude-sheet name="02 CLTV por motivo" />
+        <exclude-sheet name="02 Tasa por internet" />
+      </source>
+      <command command="tsc:tsl-filter">
+        <param name="exclude" value="04 Contactos seleccionados,04 Valor esperado por segmento,04 Exposición por segmento" />
+        <param name="on-empty" value="all" />
+        <param name="target" value="04 Plan prescriptivo" />
+      </command>
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+      </datasources>
+      <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+        <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+        <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+      </datasource-dependencies>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name="01 Clientes">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="12" bold="true">01 Clientes</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Clientes]" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+            <column-instance column="[Clientes]" derivation="Sum" name="[sum:Clientes:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Clientes:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+              <style-rule element="datalabel">
+                <format attr="font-size" value="22" />
+                <format attr="color" value="#17324D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{E3F0212D-65E4-47DB-AE5F-86DB5AED7584}" />
+    </worksheet>
+    <worksheet name="01 Bajas">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="12" bold="true">01 Bajas</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Bajas observadas]" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+            <column-instance column="[Bajas observadas]" derivation="Sum" name="[sum:Bajas observadas:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Bajas observadas:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+              <style-rule element="datalabel">
+                <format attr="font-size" value="22" />
+                <format attr="color" value="#17324D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{A1A48B50-0B05-4EE8-AED3-105854CD5E00}" />
+    </worksheet>
+    <worksheet name="01 Tasa churn">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="12" bold="true">01 Tasa churn</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Churn Value]" datatype="integer" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[Churn Value]" derivation="Avg" name="[avg:Churn Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+              <style-rule element="datalabel">
+                <format attr="font-size" value="22" />
+                <format attr="color" value="#17324D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{CD5B7E94-1EF5-4FAF-8269-ADCCC064FB7A}" />
+    </worksheet>
+    <worksheet name="01 CLTV bajas">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="12" bold="true">01 CLTV bajas</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[CLTV asociado a bajas]" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+            <column-instance column="[CLTV asociado a bajas]" derivation="Sum" name="[sum:CLTV asociado a bajas:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:CLTV asociado a bajas:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+              <style-rule element="datalabel">
+                <format attr="font-size" value="22" />
+                <format attr="color" value="#17324D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{02A218FC-E9E6-406B-965C-70F30FC28187}" />
+    </worksheet>
+    <worksheet name="01 Cargos mensuales bajas">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="12" bold="true">01 Cargos mensuales bajas</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Cargos mensuales de bajas]" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+            <column-instance column="[Cargos mensuales de bajas]" derivation="Sum" name="[sum:Cargos mensuales de bajas:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Cargos mensuales de bajas:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+              <style-rule element="datalabel">
+                <format attr="font-size" value="22" />
+                <format attr="color" value="#17324D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{05789DBC-6E5B-4963-9E00-72EB64FFB3A6}" />
+    </worksheet>
+    <worksheet name="01 Churn por contrato">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Tasa de churn por tipo de contrato</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Contract]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Contract]" derivation="None" name="[none:Contract:nk]" pivot="key" type="nominal" />
+            <column name="[Churn Value]" datatype="integer" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[Churn Value]" derivation="Avg" name="[avg:Churn Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]">
+          <groupfilter function="level-members" level="[Contract]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]</cols>
+      </table>
+      <simple-id uuid="{6F208684-15DC-4F54-AC01-2E14E6BADB57}" />
+    </worksheet>
+    <worksheet name="01 Churn por antigüedad">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Tasa de churn por antigüedad</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[tenure_group]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[tenure_group]" derivation="None" name="[none:tenure_group:nk]" pivot="key" type="nominal" />
+            <column name="[Churn Value]" datatype="integer" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[Churn Value]" derivation="Avg" name="[avg:Churn Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]">
+          <groupfilter function="level-members" level="[tenure_group]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]</cols>
+      </table>
+      <simple-id uuid="{2FFF3CBB-924B-4E72-8EA6-1CB1D598E692}" />
+    </worksheet>
+    <worksheet name="02 Motivos de churn">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Motivos reportados entre clientes que abandonaron</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Churn Reason]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Churn Reason]" derivation="None" name="[none:Churn Reason:nk]" pivot="key" type="nominal" />
+            <column name="[Bajas observadas]" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+            <column-instance column="[Bajas observadas]" derivation="Sum" name="[sum:Bajas observadas:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Bajas observadas:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Churn Reason:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Bajas observadas:qk]</cols>
+      </table>
+      <simple-id uuid="{C0DF5038-784F-4E8B-A492-12332686D321}" />
+    </worksheet>
+    <worksheet name="02 CLTV por motivo">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">CLTV asociado a bajas por motivo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Churn Reason]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Churn Reason]" derivation="None" name="[none:Churn Reason:nk]" pivot="key" type="nominal" />
+            <column name="[CLTV asociado a bajas]" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+            <column-instance column="[CLTV asociado a bajas]" derivation="Sum" name="[sum:CLTV asociado a bajas:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:CLTV asociado a bajas:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Churn Reason:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:CLTV asociado a bajas:qk]</cols>
+      </table>
+      <simple-id uuid="{86876CFE-5E38-437C-9DAB-367F57E424CF}" />
+    </worksheet>
+    <worksheet name="02 Tasa por internet">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Tasa de churn por servicio de internet</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Internet Service]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Internet Service]" derivation="None" name="[none:Internet Service:nk]" pivot="key" type="nominal" />
+            <column name="[Churn Value]" datatype="integer" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[Churn Value]" derivation="Avg" name="[avg:Churn Value:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Internet Service:nk]">
+          <groupfilter function="level-members" level="[Internet Service]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Internet Service:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Churn Value:qk]</cols>
+      </table>
+      <simple-id uuid="{2A613BB3-3618-4D3B-9818-199643ED4327}" />
+    </worksheet>
+    <worksheet name="02 Cartera por segmento">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Cartera por segmento valor-riesgo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[value_risk_segment]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[value_risk_segment]" derivation="None" name="[none:value_risk_segment:nk]" pivot="key" type="nominal" />
+            <column name="[Clientes]" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+            <column-instance column="[Clientes]" derivation="Sum" name="[sum:Clientes:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Clientes:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:value_risk_segment:nk]">
+          <groupfilter function="level-members" level="[value_risk_segment]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:value_risk_segment:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Clientes:qk]</cols>
+      </table>
+      <simple-id uuid="{9EFBEDED-1240-4222-8BB8-7B453D024637}" />
+    </worksheet>
+    <worksheet name="03 Riesgo por antigüedad">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Riesgo OOF promedio por antigüedad</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[tenure_group]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[tenure_group]" derivation="None" name="[none:tenure_group:nk]" pivot="key" type="nominal" />
+            <column name="[churn_probability_oof]" datatype="real" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[churn_probability_oof]" derivation="Avg" name="[avg:churn_probability_oof:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]">
+          <groupfilter function="level-members" level="[tenure_group]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]</cols>
+      </table>
+      <simple-id uuid="{76344160-59C2-41D6-A282-504C85A74B16}" />
+    </worksheet>
+    <worksheet name="03 Riesgo por contrato">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Riesgo OOF promedio por contrato</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[Contract]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Contract]" derivation="None" name="[none:Contract:nk]" pivot="key" type="nominal" />
+            <column name="[churn_probability_oof]" datatype="real" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[churn_probability_oof]" derivation="Avg" name="[avg:churn_probability_oof:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]">
+          <groupfilter function="level-members" level="[Contract]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]</cols>
+      </table>
+      <simple-id uuid="{27BC44C5-0CE9-44D5-86EC-65C9DAF63F2C}" />
+    </worksheet>
+    <worksheet name="03 Riesgo por perfil">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Riesgo OOF por cuadrante valor-riesgo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+            <column name="[churn_probability_oof]" datatype="real" role="measure" type="quantitative" aggregation="Avg" default-format="p0.0%" />
+            <column-instance column="[churn_probability_oof]" derivation="Avg" name="[avg:churn_probability_oof:qk]" pivot="key" type="quantitative" />
+            <column name="[value_risk_segment]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[value_risk_segment]" derivation="None" name="[none:value_risk_segment:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]">
+          <groupfilter function="level-members" level="[segmento_valor_riesgo_oof]" />
+        </filter>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]</cols>
+      </table>
+      <simple-id uuid="{719EE9D4-9455-45B1-AEE1-BA027AE13A18}" />
+    </worksheet>
+    <worksheet name="04 Contactos seleccionados">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Clientes seleccionados · capacidad dinámica</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+            <column name="[Contactos del escenario]" datatype="integer" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0" />
+            <column-instance column="[Contactos del escenario]" derivation="Sum" name="[sum:Contactos del escenario:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Contactos del escenario:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Contactos del escenario:qk]</cols>
+      </table>
+      <simple-id uuid="{908CCBE9-105D-4FB5-BE55-0624E94A74D9}" />
+    </worksheet>
+    <worksheet name="04 Valor esperado por segmento">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Valor esperado por cuadrante · supuesto 15%</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+            <column name="[Valor esperado retenido escenario 15%]" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+            <column-instance column="[Valor esperado retenido escenario 15%]" derivation="Sum" name="[sum:Valor esperado retenido escenario 15%:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Valor esperado retenido escenario 15%:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Valor esperado retenido escenario 15%:qk]</cols>
+      </table>
+      <simple-id uuid="{DF460E48-57B7-4BAE-954F-FA5C5AA58C33}" />
+    </worksheet>
+    <worksheet name="04 Exposición por segmento">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Exposición riesgo × CLTV por cuadrante</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+            <column name="[Exposición del escenario]" datatype="real" role="measure" type="quantitative" aggregation="Sum" default-format="#,##0.00" />
+            <column-instance column="[Exposición del escenario]" derivation="Sum" name="[sum:Exposición del escenario:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Exposición del escenario:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]</rows>
+        <cols>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[sum:Exposición del escenario:qk]</cols>
+      </table>
+      <simple-id uuid="{E6D818DF-1356-45C1-B674-814FE6F7A029}" />
+    </worksheet>
+    <worksheet name="03 AP test por modelo">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Average Precision en test · umbral común 0.50</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Evaluación de modelos" name="federated.2a73f8aa314f44c4a5cd8e8b2a31" />
+          </datasources>
+          <datasource-dependencies datasource="federated.2a73f8aa314f44c4a5cd8e8b2a31">
+            <column name="[modelo]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[modelo]" derivation="None" name="[none:modelo:nk]" pivot="key" type="nominal" />
+            <column name="[average_precision]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[average_precision]" derivation="Average" name="[average:average_precision:qk]" pivot="key" type="quantitative" />
+            <column name="[umbral]" datatype="real" role="dimension" type="quantitative" />
+            <column-instance column="[umbral]" derivation="None" name="[none:umbral:qk]" pivot="key" type="quantitative" />
+            <column name="[roc_auc]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[roc_auc]" derivation="Average" name="[average:roc_auc:qk]" pivot="key" type="quantitative" />
+            <column name="[average_precision]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[average_precision]" derivation="Average" name="[average:average_precision:qk]" pivot="key" type="quantitative" />
+            <column name="[precision]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[precision]" derivation="Average" name="[average:precision:qk]" pivot="key" type="quantitative" />
+            <column name="[recall]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[recall]" derivation="Average" name="[average:recall:qk]" pivot="key" type="quantitative" />
+            <column name="[f1]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[f1]" derivation="Average" name="[average:f1:qk]" pivot="key" type="quantitative" />
+            <column name="[brier]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="0.000" />
+            <column-instance column="[brier]" derivation="Average" name="[average:brier:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:average_precision:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:roc_auc:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:average_precision:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:precision:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:recall:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:f1:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:brier:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="quantitative" column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:umbral:qk]" filter-group="3" included-values="in-range">
+          <min>0.5</min>
+          <max>0.5</max>
+        </filter>
+        <sort class="computed" column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:modelo:nk]" direction="DESC" using="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:average_precision:qk]" />
+        <rows>[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:modelo:nk]</rows>
+        <cols>[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:average_precision:qk]</cols>
+      </table>
+      <simple-id uuid="{83E8BE89-EAE2-4EE4-94D8-0E5ED70D1C58}" />
+    </worksheet>
+    <worksheet name="03 F1 test umbral 050">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">F1 en test · umbral 0.50</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Evaluación de modelos" name="federated.2a73f8aa314f44c4a5cd8e8b2a31" />
+          </datasources>
+          <datasource-dependencies datasource="federated.2a73f8aa314f44c4a5cd8e8b2a31">
+            <column name="[modelo]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[modelo]" derivation="None" name="[none:modelo:nk]" pivot="key" type="nominal" />
+            <column name="[f1]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[f1]" derivation="Average" name="[average:f1:qk]" pivot="key" type="quantitative" />
+            <column name="[umbral]" datatype="real" role="dimension" type="quantitative" />
+            <column-instance column="[umbral]" derivation="None" name="[none:umbral:qk]" pivot="key" type="quantitative" />
+            <column name="[roc_auc]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[roc_auc]" derivation="Average" name="[average:roc_auc:qk]" pivot="key" type="quantitative" />
+            <column name="[average_precision]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[average_precision]" derivation="Average" name="[average:average_precision:qk]" pivot="key" type="quantitative" />
+            <column name="[precision]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[precision]" derivation="Average" name="[average:precision:qk]" pivot="key" type="quantitative" />
+            <column name="[recall]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[recall]" derivation="Average" name="[average:recall:qk]" pivot="key" type="quantitative" />
+            <column name="[f1]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[f1]" derivation="Average" name="[average:f1:qk]" pivot="key" type="quantitative" />
+            <column name="[brier]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="0.000" />
+            <column-instance column="[brier]" derivation="Average" name="[average:brier:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:f1:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:roc_auc:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:average_precision:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:precision:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:recall:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:f1:qk]" />
+              <tooltip column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:brier:qk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="color" value="#D67A2C" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="quantitative" column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:umbral:qk]" filter-group="3" included-values="in-range">
+          <min>0.5</min>
+          <max>0.5</max>
+        </filter>
+        <sort class="computed" column="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:modelo:nk]" direction="DESC" using="[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:f1:qk]" />
+        <rows>[federated.2a73f8aa314f44c4a5cd8e8b2a31].[none:modelo:nk]</rows>
+        <cols>[federated.2a73f8aa314f44c4a5cd8e8b2a31].[avg:f1:qk]</cols>
+      </table>
+      <simple-id uuid="{0E811CC0-B830-43F4-937B-EDBE0232D716}" />
+    </worksheet>
+    <worksheet name="04 Detalle de cliente">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="13" bold="true">Búsqueda de clientes y acción candidata</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1bsdz2h1i47abk11wxqu20pfu24d">
+            <column name="[CustomerID]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[CustomerID]" derivation="None" name="[none:CustomerID:nk]" pivot="key" type="nominal" />
+            <column name="[Detalle de cliente]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Detalle de cliente]" derivation="None" name="[none:Detalle de cliente:nk]" pivot="key" type="nominal" />
+            <column name="[Estado de atención]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Estado de atención]" derivation="None" name="[none:Estado de atención:nk]" pivot="key" type="nominal" />
+            <column name="[Churn Label]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Churn Label]" derivation="None" name="[none:Churn Label:nk]" pivot="key" type="nominal" />
+            <column name="[Contract]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Contract]" derivation="None" name="[none:Contract:nk]" pivot="key" type="nominal" />
+            <column name="[Internet Service]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[Internet Service]" derivation="None" name="[none:Internet Service:nk]" pivot="key" type="nominal" />
+            <column name="[segmento_valor_riesgo_oof]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[segmento_valor_riesgo_oof]" derivation="None" name="[none:segmento_valor_riesgo_oof:nk]" pivot="key" type="nominal" />
+            <column name="[accion_candidata]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[accion_candidata]" derivation="None" name="[none:accion_candidata:nk]" pivot="key" type="nominal" />
+            <column name="[motivo_recomendacion]" datatype="string" role="dimension" type="nominal" />
+            <column-instance column="[motivo_recomendacion]" derivation="None" name="[none:motivo_recomendacion:nk]" pivot="key" type="nominal" />
+            <column name="[Tenure Months]" datatype="integer" role="measure" type="quantitative" aggregation="Average" default-format="#,##0" />
+            <column-instance column="[Tenure Months]" derivation="Average" name="[average:Tenure Months:qk]" pivot="key" type="quantitative" />
+            <column name="[CLTV]" datatype="integer" role="measure" type="quantitative" aggregation="Average" default-format="#,##0" />
+            <column-instance column="[CLTV]" derivation="Average" name="[average:CLTV:qk]" pivot="key" type="quantitative" />
+            <column name="[churn_probability_oof]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="p0.0%" />
+            <column-instance column="[churn_probability_oof]" derivation="Average" name="[average:churn_probability_oof:qk]" pivot="key" type="quantitative" />
+            <column name="[ranking_prioridad]" datatype="real" role="measure" type="quantitative" aggregation="Average" default-format="#,##0" />
+            <column-instance column="[ranking_prioridad]" derivation="Average" name="[average:ranking_prioridad:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-family" value="Arial" />
+            <format attr="color" value="#17324D" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Detalle de cliente:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Churn Label:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Internet Service:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:accion_candidata:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:motivo_recomendacion:nk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:Tenure Months:qk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:CLTV:qk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:churn_probability_oof:qk]" />
+              <tooltip column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:ranking_prioridad:qk]" />
+              <color column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Estado de atención:nk]" />
+            </encodings>
+            <customized-tooltip show-buttons="false">
+              <formatted-text />
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="color" value="#138A8A" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:CustomerID:nk]">
+          <groupfilter function="level-members" level="[CustomerID]" />
+        </filter>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Churn Label:nk]">
+          <groupfilter function="level-members" level="[Churn Label]" />
+        </filter>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]">
+          <groupfilter function="level-members" level="[Contract]" />
+        </filter>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]">
+          <groupfilter function="level-members" level="[segmento_valor_riesgo_oof]" />
+        </filter>
+        <filter class="categorical" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Estado de atención:nk]">
+          <groupfilter function="level-members" level="[Estado de atención]" />
+        </filter>
+        <sort class="computed" column="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:CustomerID:nk]" direction="ASC" using="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[avg:ranking_prioridad:qk]" />
+        <rows>[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:CustomerID:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid="{C0A894FF-DAF3-4403-9033-A5F1B716FAAE}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="01 Resumen ejecutivo">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="16" bold="true">01 Resumen ejecutivo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element="dash-text">
+          <format attr="color" value="#17324D" />
+          <format attr="font-family" value="Arial" />
+        </style-rule>
+      </style>
+      <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" />
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+      </datasources>
+      <zones>
+        <zone h="100000" id="1" type="layout-basic" w="100000" x="0" y="0">
+          <zone fixed-size="300" h="5200" id="9" is-fixed="true" type="text" w="98000" x="1000" y="1000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">01 · RETENCIÓN DE CLIENTES</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="9" bold="false">Corte Q3 · muestra IBM Telco de 7.043 clientes. Churn observado: 26,5% (IC 95% Wilson: 25,5%–27,6%). Sin fecha de alta/baja; la antigüedad está en meses.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+          <zone h="6000" id="28" name="01 Churn por contrato" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]" show-null-ctrls="false" type="filter" values="relevant" w="47000" x="1000" y="7000" />
+          <zone h="6000" id="29" name="01 Churn por antigüedad" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]" show-null-ctrls="false" type="filter" values="relevant" w="50000" x="49000" y="7000" />
+          <zone h="14500" id="2" name="01 Clientes" show-title="true" w="20000" x="0" y="15000" />
+          <zone h="14500" id="3" name="01 Bajas" show-title="true" w="20000" x="20000" y="15000" />
+          <zone h="14500" id="4" name="01 Tasa churn" show-title="true" w="20000" x="40000" y="15000" />
+          <zone h="14500" id="5" name="01 CLTV bajas" show-title="true" w="20000" x="60000" y="15000" />
+          <zone h="14500" id="6" name="01 Cargos mensuales bajas" show-title="true" w="20000" x="80000" y="15000" />
+          <zone h="57000" id="7" name="01 Churn por contrato" show-title="true" w="50000" x="0" y="31500" />
+          <zone h="57000" id="8" name="01 Churn por antigüedad" show-title="true" w="50000" x="50000" y="31500" />
+          <zone fixed-size="300" h="9000" id="30" is-fixed="true" type="text" w="98000" x="1000" y="90000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">LECTURA ESTADÍSTICA</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="8" bold="false">Medianas de antigüedad: 10 meses en bajas y 38 en permanencias (Mann–Whitney p≈2,42×10⁻²⁰⁸). El CLTV es un índice del archivo y los cargos están en unidades monetarias no especificadas.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name="Phone" />
+      </devicelayouts>
+      <simple-id uuid="{7AA0D4EA-9D70-409C-BCDC-06294378B5F2}" />
+    </dashboard>
+    <dashboard name="02 Diagnóstico">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="16" bold="true">02 Diagnóstico</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element="dash-text">
+          <format attr="color" value="#17324D" />
+          <format attr="font-family" value="Arial" />
+        </style-rule>
+      </style>
+      <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" />
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+      </datasources>
+      <zones>
+        <zone h="100000" id="10" type="layout-basic" w="100000" x="0" y="0">
+          <zone fixed-size="300" h="5200" id="15" is-fixed="true" type="text" w="98000" x="1000" y="1000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">02 · DÓNDE SE CONCENTRA EL CHURN</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="9" bold="false">Compare contrato, antigüedad, internet, motivo y segmento. Contrato × churn: χ²(2)=1.184,60; p&lt;0,001; V de Cramér=0,410. Las diferencias describen asociaciones, no causalidad.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+          <zone h="6000" id="31" name="02 Tasa por internet" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Internet Service:nk]" show-null-ctrls="false" type="filter" values="relevant" w="48000" x="1000" y="7000" />
+          <zone h="6000" id="32" name="02 Cartera por segmento" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:value_risk_segment:nk]" show-null-ctrls="false" type="filter" values="relevant" w="49000" x="50000" y="7000" />
+          <zone h="34500" id="11" name="02 Motivos de churn" show-title="true" w="50000" x="0" y="15000" />
+          <zone h="34500" id="12" name="02 CLTV por motivo" show-title="true" w="50000" x="50000" y="15000" />
+          <zone h="34500" id="13" name="02 Tasa por internet" show-title="true" w="50000" x="0" y="51000" />
+          <zone h="34500" id="14" name="02 Cartera por segmento" show-title="true" w="50000" x="50000" y="51000" />
+          <zone fixed-size="300" h="12000" id="33" is-fixed="true" type="text" w="98000" x="1000" y="87000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">CONTEXTO Y LÍMITE TEMPORAL</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="8" bold="false">Entre clientes que abandonaron, el 20% de mayor CLTV concentra 27,7% del CLTV y el 80% se acumula al 69,1% de los clientes. No existen fechas transaccionales para afirmar tendencia o estacionalidad; “antigüedad” no es calendario.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name="Phone" />
+      </devicelayouts>
+      <simple-id uuid="{68EFBC4B-8E23-419B-9620-54DE1DEE6858}" />
+    </dashboard>
+    <dashboard name="03 Riesgo predictivo">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="16" bold="true">03 Riesgo predictivo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element="dash-text">
+          <format attr="color" value="#17324D" />
+          <format attr="font-family" value="Arial" />
+        </style-rule>
+      </style>
+      <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" />
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+        <datasource caption="Evaluación de modelos" name="federated.2a73f8aa314f44c4a5cd8e8b2a31" />
+      </datasources>
+      <zones>
+        <zone h="100000" id="16" type="layout-basic" w="100000" x="0" y="0">
+          <zone fixed-size="300" h="5200" id="20" is-fixed="true" type="text" w="98000" x="1000" y="1000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">03 · A QUIÉN CONVIENE REVISAR</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="9" bold="false">Probabilidad OOF por cliente y evaluación separada en test. La selección de XGBoost se hizo por Average Precision en CV; la importancia de variables es predictiva, no causal.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+          <zone h="6000" id="34" name="03 Riesgo por contrato" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]" show-null-ctrls="false" type="filter" values="relevant" w="32000" x="1000" y="7000" />
+          <zone h="6000" id="35" name="03 Riesgo por antigüedad" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:tenure_group:nk]" show-null-ctrls="false" type="filter" values="relevant" w="32000" x="34000" y="7000" />
+          <zone h="6000" id="36" name="03 Riesgo por perfil" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]" show-null-ctrls="false" type="filter" values="relevant" w="32000" x="67000" y="7000" />
+          <zone h="32000" id="17" name="03 Riesgo por antigüedad" show-title="true" w="50000" x="0" y="14000" />
+          <zone h="32000" id="18" name="03 Riesgo por contrato" show-title="true" w="50000" x="50000" y="14000" />
+          <zone h="32000" id="19" name="03 Riesgo por perfil" show-title="true" w="33000" x="0" y="48000" />
+          <zone h="32000" id="37" name="03 AP test por modelo" show-title="true" w="33000" x="33500" y="48000" />
+          <zone h="32000" id="38" name="03 F1 test umbral 050" show-title="true" w="33000" x="67000" y="48000" />
+          <zone fixed-size="300" h="18000" id="21" is-fixed="true" type="text" w="98000" x="1000" y="81000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">EVALUACIÓN Y SEÑALES · TEST SEPARADO</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="8" bold="false">CV Average Precision: XGBoost 0,6906; test: AUC 0,8583 y AP 0,6686. Logística: AP test 0,6756 (diferencia pequeña). XGBoost F1: 0,5888 con umbral 0,50; 0,6468 con umbral OOF train 0,31 (recall 0,7718; precision 0,5566). Importancia por permutación: Dependents 0,0340, Contract 0,0324 y Tenure Months 0,0202. No es causal; OOF no es validación temporal.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name="Phone" />
+      </devicelayouts>
+      <simple-id uuid="{CE01E6C6-8FF7-48B1-9EA6-D4857E86954C}" />
+    </dashboard>
+    <dashboard name="04 Plan prescriptivo">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor="#17324D" fontname="Arial" fontsize="16" bold="true">04 Plan prescriptivo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element="dash-text">
+          <format attr="color" value="#17324D" />
+          <format attr="font-family" value="Arial" />
+        </style-rule>
+      </style>
+      <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" />
+      <datasources>
+        <datasource caption="Telco Customer Churn" name="federated.1bsdz2h1i47abk11wxqu20pfu24d" />
+      </datasources>
+      <zones>
+        <zone h="100000" id="22" type="layout-basic" w="100000" x="0" y="0">
+          <zone fixed-size="300" h="5200" id="27" is-fixed="true" type="text" w="98000" x="1000" y="1000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">04 · CÓMO ASIGNAR LA CAPACIDAD</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="9" bold="false">Filtra un cliente, segmento o contrato. Ajusta K para simular la priorización lexicográfica por cuadrantes; la capacidad representa espacio de revisión/contacto, no acciones ejecutadas.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+          <zone custom-title="true" h="6500" id="39" mode="slider" param="[Parameters].[Capacidad de contacto]" type-v2="paramctrl" w="15000" x="0" y="7000">
+            <formatted-text>
+              <run fontcolor="#425466" fontname="Arial" fontsize="9">Capacidad K</run>
+            </formatted-text>
+          </zone>
+          <zone h="6500" id="40" name="04 Detalle de cliente" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:CustomerID:nk]" show-null-ctrls="false" type="filter" values="relevant" w="24500" x="15500" y="7000" />
+          <zone h="6500" id="41" name="04 Detalle de cliente" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Churn Label:nk]" show-null-ctrls="false" type="filter" values="relevant" w="13000" x="40500" y="7000" />
+          <zone h="6500" id="42" name="04 Detalle de cliente" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Contract:nk]" show-null-ctrls="false" type="filter" values="relevant" w="15500" x="54000" y="7000" />
+          <zone h="6500" id="43" name="04 Detalle de cliente" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:segmento_valor_riesgo_oof:nk]" show-null-ctrls="false" type="filter" values="relevant" w="20000" x="70000" y="7000" />
+          <zone h="6500" id="44" name="04 Detalle de cliente" param="[federated.1bsdz2h1i47abk11wxqu20pfu24d].[none:Estado de atención:nk]" show-null-ctrls="false" type="filter" values="relevant" w="9500" x="90500" y="7000" />
+          <zone h="24500" id="23" name="04 Contactos seleccionados" show-title="true" w="33000" x="0" y="15000" />
+          <zone h="24500" id="24" name="04 Valor esperado por segmento" show-title="true" w="33000" x="33500" y="15000" />
+          <zone h="24500" id="25" name="04 Exposición por segmento" show-title="true" w="33000" x="67000" y="15000" />
+          <zone h="44500" id="45" name="04 Detalle de cliente" show-title="true" w="100000" x="0" y="41500" />
+          <zone fixed-size="300" h="12000" id="46" is-fixed="true" type="text" w="98000" x="1000" y="87000">
+            <formatted-text>
+              <run fontcolor="#17324D" fontname="Arial" fontsize="10" bold="true">INTERPRETACIÓN DE LA ASIGNACIÓN</run>
+              <run>
+</run>
+              <run fontcolor="#425466" fontname="Arial" fontsize="8" bold="false">K ordena la lista lexicográfica por cuadrante y probabilidad OOF; para K=500 reproduce la política base. Exposición = p̂×CLTV. Valor esperado = exposición×15% supuesto; no incluye costos ni eficacia observada. No interpretar como clientes salvados o ingresos causados.</run>
+            </formatted-text>
+            <zone-style />
+          </zone>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name="Phone" />
+      </devicelayouts>
+      <simple-id uuid="{CF43EEF5-26DA-4260-A26D-EE24EA1B6E5F}" />
+    </dashboard>
+  </dashboards>
+  <stories>
+    <story name="Ruta de decisión">
+      <story-points>
+        <story-point captioned-as="1 · Magnitud del churn" caption="1 · Magnitud del churn" id="1">
+          <story-snapshot type="dashboard" name="01 Resumen ejecutivo" />
+        </story-point>
+        <story-point captioned-as="2 · Diagnóstico de segmentos y causas" caption="2 · Diagnóstico de segmentos y causas" id="2">
+          <story-snapshot type="dashboard" name="02 Diagnóstico" />
+        </story-point>
+        <story-point captioned-as="3 · Riesgo y desempeño predictivo" caption="3 · Riesgo y desempeño predictivo" id="3">
+          <story-snapshot type="dashboard" name="03 Riesgo predictivo" />
+        </story-point>
+        <story-point captioned-as="4 · Capacidad y clientes priorizados" caption="4 · Capacidad y clientes priorizados" id="4">
+          <story-snapshot type="dashboard" name="04 Plan prescriptivo" />
+        </story-point>
+      </story-points>
+      <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" />
+      <navigator type="caption" />
+    </story>
+  </stories>
+  <windows source-height="30">
+    <window class="dashboard" name="01 Resumen ejecutivo" maximized="true">
+      <viewpoints>
+        <viewpoint name="01 Clientes">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 Bajas">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 Tasa churn">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 CLTV bajas">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 Cargos mensuales bajas">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 Churn por contrato">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="01 Churn por antigüedad">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{0459D881-E563-4127-BF4A-DDB25478DC34}" />
+    </window>
+    <window class="dashboard" name="02 Diagnóstico">
+      <viewpoints>
+        <viewpoint name="02 Motivos de churn">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="02 CLTV por motivo">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="02 Tasa por internet">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="02 Cartera por segmento">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{5FAA9941-D1A0-475A-9456-4ED360702B80}" />
+    </window>
+    <window class="dashboard" name="03 Riesgo predictivo">
+      <viewpoints>
+        <viewpoint name="03 Riesgo por antigüedad">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="03 Riesgo por contrato">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="03 Riesgo por perfil">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{AE5F64BB-36B4-41EF-A40A-E8248AE2EC48}" />
+    </window>
+    <window class="dashboard" name="04 Plan prescriptivo">
+      <viewpoints>
+        <viewpoint name="04 Contactos seleccionados">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="04 Valor esperado por segmento">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="04 Exposición por segmento">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{A86ED8F9-C429-47B0-A40D-89D28EDD9FCD}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Clientes">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{74BDA292-D5A2-4910-8C3C-05075E5F6850}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Bajas">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{CD9626AA-B964-455C-A916-B062D76B6F44}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Tasa churn">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{9E60BDE0-528C-45AF-B023-EBBD6672410D}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 CLTV bajas">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{204DEEF4-FBCC-4AE8-B676-87DEFA4D5B1F}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Cargos mensuales bajas">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{EA101032-3F98-4B58-88F5-06F608601314}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Churn por contrato">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{49598687-F750-4C21-914C-B6F0DE4584CC}" />
+    </window>
+    <window class="worksheet" hidden="true" name="01 Churn por antigüedad">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{F06A86DA-E750-4BE1-8703-B02FD5C43886}" />
+    </window>
+    <window class="worksheet" hidden="true" name="02 Motivos de churn">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{7634CB88-6828-4085-81D9-B46E78613DBF}" />
+    </window>
+    <window class="worksheet" hidden="true" name="02 CLTV por motivo">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{D6EFCED8-5195-4231-A129-03C72459413E}" />
+    </window>
+    <window class="worksheet" hidden="true" name="02 Tasa por internet">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{FFE60B0A-8EF5-43A8-905E-7C153F48DF39}" />
+    </window>
+    <window class="worksheet" hidden="true" name="02 Cartera por segmento">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{55E94D47-C0A0-4103-9257-81FC27B2A4A1}" />
+    </window>
+    <window class="worksheet" hidden="true" name="03 Riesgo por antigüedad">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{016A3524-6251-4D42-BBCA-2ACA73BF9600}" />
+    </window>
+    <window class="worksheet" hidden="true" name="03 Riesgo por contrato">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{E6039EB4-22DC-4DC8-8EC9-4D0CC7861F0A}" />
+    </window>
+    <window class="worksheet" hidden="true" name="03 Riesgo por perfil">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{7C764C80-7ABF-40CE-80E2-72A1FAA9DDE4}" />
+    </window>
+    <window class="worksheet" hidden="true" name="04 Contactos seleccionados">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{F2ED06E5-BA77-4395-B86F-4FE1E9295CBA}" />
+    </window>
+    <window class="worksheet" hidden="true" name="04 Valor esperado por segmento">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{09C5991E-E770-4005-9D65-6540C77E652B}" />
+    </window>
+    <window class="worksheet" hidden="true" name="04 Exposición por segmento">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{C0D8313F-0925-414A-8433-9F94D7D6958E}" />
+    </window>
+    <window class="worksheet" hidden="true" name="03 AP test por modelo">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{85A669A2-02B3-4C8D-85EB-2ABDEADDEF39}" />
+    </window>
+    <window class="worksheet" hidden="true" name="03 F1 test umbral 050">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{E88A4BB3-3567-4C69-883E-0A4CD5510815}" />
+    </window>
+    <window class="worksheet" hidden="true" name="04 Detalle de cliente">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{90F0D7CC-B168-41E6-B529-DADBAF6EDF9C}" />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height="384" name="Sheet 1" width="384">
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAFXUlEQVR4nO3VMQEAIAzAMMC/5yFjRxMF/XpnZg4AOW87AIAdBgAQZQAAUQYAEGUAAFEG
+      ABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAA
+      UQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBl
+      AABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYA
+      EGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABR
+      BgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUA
+      AFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQ
+      ZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEG
+      ABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAA
+      UQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBl
+      AABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYA
+      EGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABR
+      BgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUA
+      AFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQ
+      ZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEG
+      ABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAA
+      UQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBl
+      AABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYA
+      EGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABR
+      BgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUA
+      AFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQ
+      ZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEG
+      ABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAA
+      UQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBl
+      AABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEGABBlAABRBgAQZQAAUQYA
+      EGUAAFEGABBlAABRBgAQZQAAUQYAEGUAAFEfFxoG/IiMv0YAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
